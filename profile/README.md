@@ -7,6 +7,7 @@
 <p>
   <a href="https://id.umbrella.su"><img src="https://img.shields.io/badge/Umbrella_ID-id.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=D4785A" alt="Umbrella ID" /></a>
   <a href="https://console.umbrella.su"><img src="https://img.shields.io/badge/Console-console.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Console" /></a>
+  <a href="https://chat.umbrella.su"><img src="https://img.shields.io/badge/Chat-chat.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Chat" /></a>
   <a href="https://strike.umbrella.su"><img src="https://img.shields.io/badge/Strike-strike.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Strike" /></a>
   <a href="https://zachetka.umbrella.su"><img src="https://img.shields.io/badge/Зачётка-zachetka.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Зачётка" /></a>
   <a href="https://github.com/studio-umbrella/umbrella-island-releases/releases/latest"><img src="https://img.shields.io/badge/Island_v2.0.1-Windows_10%2F11-181513?style=flat-square&labelColor=0E0D0C&color=3FB583" alt="Umbrella Island" /></a>
@@ -99,6 +100,7 @@
   <sub>
     <a href="https://id.umbrella.su">id.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://console.umbrella.su">console.umbrella.su</a> &nbsp;·&nbsp;
+    <a href="https://chat.umbrella.su">chat.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://strike.umbrella.su">strike.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://zachetka.umbrella.su">zachetka.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://github.com/studio-umbrella/umbrella-island-releases/releases/latest">Скачать Umbrella Island для Windows</a>

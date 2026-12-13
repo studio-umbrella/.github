@@ -105,7 +105,7 @@
   <g transform="translate(320, 362)">
     <rect width="476" height="58" rx="16" fill="#181513" stroke="#D4785A" stroke-opacity="0.30" stroke-width="1.1"/>
     <text x="238" y="25" text-anchor="middle" fill="#D9D0C5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12.5" font-weight="500">Визуальный слой: <tspan fill="#E8957C" font-weight="600">umbrella-ui #v0.3.2</tspan>  ·  Внутренняя шина: <tspan fill="#9CE2C3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">umbrella-prod</tspan></text>
-    <text x="238" y="44" text-anchor="middle" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">JWKS verify: sso-backend:8000  ·  Голосовой узел: chat.umbrella.su (:4991)</text>
+    <text x="238" y="44" text-anchor="middle" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">JWKS: sso-backend:8000  ·  Umbrella Chat (Fluxer + LiveKit): 127.0.0.1:4991 + 7881/7882</text>
   </g>
 
   <!-- ================= ZONE 3: CLOUD & DELIVERY ================= -->
