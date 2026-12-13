@@ -33,6 +33,20 @@
   <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/bento.svg" alt="Семейство продуктов Studio Umbrella" width="100%" />
 </p>
 
+<table width="100%">
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://strike.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-strike.jpg" alt="Strike" width="100%" /></a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://zachetka.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-zachetka.jpg" alt="Зачётка" width="100%" /></a>
+    </td>
+    <td width="33.3%" valign="top">
+      <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-game.jpg" alt="Путь — Game R&D" width="100%" />
+    </td>
+  </tr>
+</table>
+
 <br />
 
 <table width="100%">
