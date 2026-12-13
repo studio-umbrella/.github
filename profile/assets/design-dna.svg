@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="dnaBg" x1="600" y1="0" x2="600" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141210"/>
+      <stop offset="100%" stop-color="#0B0A09"/>
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F1C19"/>
+      <stop offset="100%" stop-color="#141210"/>
+    </linearGradient>
+    <linearGradient id="dnaRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5EC" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFF5EC" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Showcase Frame -->
+  <rect x="1" y="1" width="1198" height="318" rx="28" fill="url(#dnaBg)" stroke="url(#dnaRim)" stroke-width="1.2"/>
+
+  <!-- Left Panel: Warm Anthracite Material Swatches -->
+  <g transform="translate(22, 22)">
+    <rect width="736" height="276" rx="22" fill="url(#panelBg)" stroke="url(#dnaRim)" stroke-width="1.1"/>
+    <text x="28" y="36" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.6">ПАЛИТРА МАТЕРИАЛОВ  ·  UMBRELLA-UI TOKENS.CSS</text>
+    <text x="28" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5">Тёплый антрацит. Ноль визуального шума.</text>
+
+    <!-- 5 Precision Color Swatch Cards -->
+    <!-- Swatch 1: Sidebar -->
+    <g transform="translate(28, 92)">
+      <rect width="124" height="156" rx="16" fill="#161412" stroke="#FFF5EC" stroke-opacity="0.14"/>
+      <rect x="12" y="12" width="100" height="76" rx="10" fill="#0E0D0C" stroke="#FFF5EC" stroke-opacity="0.06"/>
+      <text x="14" y="112" fill="#F5EFEA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12.5" font-weight="600">Sidebar</text>
+      <text x="14" y="130" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">#161412</text>
+      <text x="14" y="145" fill="#6E6359" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5">--sidebar</text>
+    </g>
+
+    <!-- Swatch 2: Background -->
+    <g transform="translate(167, 92)">
+      <rect width="124" height="156" rx="16" fill="#161412" stroke="#FFF5EC" stroke-opacity="0.14"/>
+      <rect x="12" y="12" width="100" height="76" rx="10" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.10"/>
+      <text x="14" y="112" fill="#F5EFEA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12.5" font-weight="600">Anthracite</text>
+      <text x="14" y="130" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">#1C1917</text>
+      <text x="14" y="145" fill="#6E6359" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5">--background</text>
+    </g>
+
+    <!-- Swatch 3: Surface Card -->
+    <g transform="translate(306, 92)">
+      <rect width="124" height="156" rx="16" fill="#161412" stroke="#FFF5EC" stroke-opacity="0.14"/>
+      <rect x="12" y="12" width="100" height="76" rx="10" fill="#242220" stroke="#FFF5EC" stroke-opacity="0.14"/>
+      <text x="14" y="112" fill="#F5EFEA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12.5" font-weight="600">Elevated</text>
+      <text x="14" y="130" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">#242220</text>
+      <text x="14" y="145" fill="#6E6359" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5">--card</text>
+    </g>
+
+    <!-- Swatch 4: Terracotta Brand -->
+    <g transform="translate(445, 92)">
+      <rect width="124" height="156" rx="16" fill="#1F1815" stroke="#D4785A" stroke-opacity="0.45"/>
+      <rect x="12" y="12" width="100" height="76" rx="10" fill="#D4785A"/>
+      <text x="14" y="112" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12.5" font-weight="600">Terracotta</text>
+      <text x="14" y="130" fill="#C4B6A4" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">#D4785A</text>
+      <text x="14" y="145" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5">--brand</text>
+    </g>
+
+    <!-- Swatch 5: Emerald Signal -->
+    <g transform="translate(584, 92)">
+      <rect width="124" height="156" rx="16" fill="#141D18" stroke="#3FB583" stroke-opacity="0.38"/>
+      <rect x="12" y="12" width="100" height="76" rx="10" fill="#3FB583"/>
+      <text x="14" y="112" fill="#9CE2C3" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12.5" font-weight="600">Signal</text>
+      <text x="14" y="130" fill="#C4B6A4" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">#3FB583</text>
+      <text x="14" y="145" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5">--success</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Typography & AppShell Blueprint -->
+  <g transform="translate(776, 22)">
+    <rect width="402" height="276" rx="22" fill="url(#panelBg)" stroke="url(#dnaRim)" stroke-width="1.1"/>
+    <text x="28" y="36" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.6">ТИПОГРАФИКА И КАРКАС</text>
+
+    <!-- Typography Specimen -->
+    <text x="28" y="76" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8">Aa  Inter &amp; SF Pro</text>
+    <text x="28" y="101" fill="#B5A48F" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13">0123456789 · JetBrains Mono</text>
+
+    <!-- Mini AppShell Wireframe Window -->
+    <g transform="translate(28, 122)">
+      <rect width="346" height="126" rx="14" fill="#12100F" stroke="#FFF5EC" stroke-opacity="0.14"/>
+      <!-- Window Sidebar -->
+      <rect x="1" y="1" width="84" height="124" rx="13" fill="#161412"/>
+      <circle cx="18" cy="18" r="4" fill="#D4785A"/>
+      <rect x="28" y="14" width="42" height="8" rx="4" fill="#2E2B27"/>
+      <rect x="12" y="36" width="62" height="14" rx="5" fill="#2A221E" stroke="#D4785A" stroke-opacity="0.45" stroke-width="0.8"/>
+      <rect x="12" y="56" width="54" height="10" rx="4" fill="#221F1D"/>
+      <rect x="12" y="72" width="58" height="10" rx="4" fill="#221F1D"/>
+      <line x1="85" y1="1" x2="85" y2="125" stroke="#FFF5EC" stroke-opacity="0.08"/>
+
+      <!-- Window Header -->
+      <line x1="85" y1="28" x2="345" y2="28" stroke="#FFF5EC" stroke-opacity="0.08"/>
+      <rect x="98" y="11" width="76" height="8" rx="4" fill="#D9D0C5" fill-opacity="0.7"/>
+      <rect x="292" y="9" width="40" height="12" rx="6" fill="#17241E" stroke="#3FB583" stroke-opacity="0.4" stroke-width="0.8"/>
+
+      <!-- Window Content Cards -->
+      <rect x="98" y="40" width="112" height="68" rx="9" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.08"/>
+      <rect x="108" y="50" width="48" height="7" rx="3.5" fill="#E8957C"/>
+      <rect x="108" y="64" width="84" height="6" rx="3" fill="#2E2B27"/>
+      <rect x="108" y="76" width="68" height="6" rx="3" fill="#2E2B27"/>
+
+      <rect x="220" y="40" width="112" height="68" rx="9" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.08"/>
+      <rect x="230" y="50" width="52" height="7" rx="3.5" fill="#3FB583"/>
+      <rect x="230" y="64" width="84" height="6" rx="3" fill="#2E2B27"/>
+      <rect x="230" y="76" width="60" height="6" rx="3" fill="#2E2B27"/>
+
+      <text x="215" y="120" text-anchor="middle" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5">AppShell · AppSidebar · AppHeader · MobileNav</text>
+    </g>
+  </g>
+</svg>

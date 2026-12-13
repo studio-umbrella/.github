@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bentoCanvas" x1="600" y1="0" x2="600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E0D0C"/>
+      <stop offset="100%" stop-color="#090807"/>
+    </linearGradient>
+    <linearGradient id="tileBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1B18"/>
+      <stop offset="100%" stop-color="#12100F"/>
+    </linearGradient>
+    <linearGradient id="tileWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#281F1B"/>
+      <stop offset="52%" stop-color="#191614"/>
+      <stop offset="100%" stop-color="#110F0E"/>
+    </linearGradient>
+    <linearGradient id="tileEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18221D"/>
+      <stop offset="50%" stop-color="#171513"/>
+      <stop offset="100%" stop-color="#110F0E"/>
+    </linearGradient>
+    <linearGradient id="tileRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5EC" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFF5EC" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="sloWave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3FB583" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3FB583" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Bento Frame -->
+  <rect x="1" y="1" width="1198" height="718" rx="30" fill="url(#bentoCanvas)" stroke="#FFF5EC" stroke-opacity="0.10" stroke-width="1.2"/>
+
+  <!-- ================= ROW 1: PLATFORM CORE ================= -->
+  <!-- Card 1: Umbrella ID (570 x 216) -->
+  <g transform="translate(22, 22)">
+    <rect width="570" height="216" rx="24" fill="url(#tileWarm)" stroke="url(#tileRim)" stroke-width="1.2"/>
+
+    <!-- Mini OIDC Token Pass UI Graphic -->
+    <g transform="translate(382, 24)">
+      <rect width="164" height="76" rx="14" fill="#14110F" stroke="#D4785A" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="24" cy="24" r="10" fill="#2A211C" stroke="#E8957C" stroke-width="1.2"/>
+      <circle cx="24" cy="24" r="3.5" fill="#E8957C"/>
+      <text x="42" y="23" fill="#F5EFEA" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="600">RS256 · JWKS</text>
+      <text x="42" y="36" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9">PKCE S256 ✓</text>
+      <rect x="14" y="48" width="136" height="16" rx="6" fill="#1E1916"/>
+      <text x="82" y="59" text-anchor="middle" fill="#E8957C" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9">typ: at+jwt · aud</text>
+    </g>
+
+    <text x="30" y="38" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.6">ПЛАТФОРМА  ·  IDENTITY</text>
+    <text x="30" y="78" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="31" font-weight="700" letter-spacing="-0.8">Umbrella ID</text>
+    <text x="30" y="114" fill="#C4B6A4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14.5">Собственный провайдер OpenID Connect. Асимметричная подпись RS256,</text>
+    <text x="30" y="136" fill="#C4B6A4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14.5">обязательный PKCE S256, ротация цепочек и межсервисные aud-токены.</text>
+
+    <rect x="30" y="164" width="150" height="28" rx="14" fill="#15231C" stroke="#3FB583" stroke-opacity="0.38"/>
+    <circle cx="46" cy="178" r="4" fill="#3FB583"/>
+    <text x="58" y="182" fill="#A3E6C7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="500">id.umbrella.su</text>
+
+    <rect x="190" y="164" width="128" height="28" rx="14" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.09"/>
+    <text x="254" y="182" text-anchor="middle" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">SSO · OIDC Core</text>
+  </g>
+
+  <!-- Card 2: Umbrella Console (570 x 216) -->
+  <g transform="translate(608, 22)">
+    <rect width="570" height="216" rx="24" fill="url(#tileEmerald)" stroke="url(#tileRim)" stroke-width="1.2"/>
+
+    <!-- Live SLO Telemetry Widget -->
+    <g transform="translate(364, 24)">
+      <rect width="182" height="76" rx="14" fill="#121614" stroke="#3FB583" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="14" y="21" fill="#9CE2C3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="600">SLO 99.9% · HEALTHY</text>
+      <path d="M14 58 C38 58, 48 42, 70 44 C92 46, 106 32, 128 34 C146 36, 156 26, 168 28 L168 64 L14 64 Z" fill="url(#sloWave)"/>
+      <path d="M14 58 C38 58, 48 42, 70 44 C92 46, 106 32, 128 34 C146 36, 156 26, 168 28" stroke="#3FB583" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <circle cx="168" cy="28" r="3.5" fill="#3FB583"/>
+    </g>
+
+    <text x="30" y="38" fill="#9CE2C3" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.6">ПЛАТФОРМА  ·  OBSERVABILITY</text>
+    <text x="30" y="78" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="31" font-weight="700" letter-spacing="-0.8">Umbrella Console</text>
+    <text x="30" y="114" fill="#C4B6A4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14.5">Единый пульт по Контракту v1: минутный /health, бюджеты ошибок SLO,</text>
+    <text x="30" y="136" fill="#C4B6A4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14.5">сквозные ветки инцидентов в Telegram, релизы CI и шифрование age.</text>
+
+    <rect x="30" y="164" width="184" height="28" rx="14" fill="#15231C" stroke="#3FB583" stroke-opacity="0.38"/>
+    <circle cx="46" cy="178" r="4" fill="#3FB583"/>
+    <text x="58" y="182" fill="#A3E6C7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="500">console.umbrella.su</text>
+
+    <rect x="224" y="164" width="118" height="28" rx="14" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.09"/>
+    <text x="283" y="182" text-anchor="middle" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">/status · age</text>
+  </g>
+
+  <!-- ================= ROW 2: EDUCATION & DESIGN ================= -->
+  <!-- Card 3: Strike (374 x 224) -->
+  <g transform="translate(22, 254)">
+    <rect width="374" height="224" rx="24" fill="url(#tileBase)" stroke="url(#tileRim)" stroke-width="1.2"/>
+    <!-- Mini Timetable Grid Icon -->
+    <g transform="translate(298, 26)">
+      <rect width="48" height="40" rx="9" fill="#1A1715" stroke="#FFF5EC" stroke-opacity="0.12"/>
+      <rect x="7" y="8" width="15" height="9" rx="2.5" fill="#D4785A" fill-opacity="0.85"/>
+      <rect x="26" y="8" width="15" height="9" rx="2.5" fill="#332E2A"/>
+      <rect x="7" y="22" width="34" height="10" rx="2.5" fill="#3FB583" fill-opacity="0.55"/>
+    </g>
+
+    <text x="28" y="38" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">ОБРАЗОВАНИЕ  ·  РАСПИСАНИЕ</text>
+    <text x="28" y="76" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">Strike</text>
+    <text x="28" y="108" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">Сетка пар колледжа вместо Excel, живой</text>
+    <text x="28" y="129" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">контроль конфликтов, расчёт ЗП в академ.</text>
+    <text x="28" y="150" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">часах, открытое PWA, .ics и Telegram-бот.</text>
+
+    <rect x="28" y="174" width="174" height="28" rx="14" fill="#15231C" stroke="#3FB583" stroke-opacity="0.38"/>
+    <circle cx="44" cy="188" r="4" fill="#3FB583"/>
+    <text x="56" y="192" fill="#A3E6C7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="500">strike.umbrella.su</text>
+  </g>
+
+  <!-- Card 4: Зачётка (376 x 224) -->
+  <g transform="translate(412, 254)">
+    <rect width="376" height="224" rx="24" fill="url(#tileBase)" stroke="url(#tileRim)" stroke-width="1.2"/>
+    <!-- Mini Academic Progress Ring / Bars -->
+    <g transform="translate(300, 26)">
+      <rect width="48" height="40" rx="9" fill="#1A1715" stroke="#FFF5EC" stroke-opacity="0.12"/>
+      <line x1="9" y1="13" x2="39" y2="13" stroke="#E8957C" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="9" y1="21" x2="31" y2="21" stroke="#D9D0C5" stroke-opacity="0.6" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="9" y1="29" x2="35" y2="29" stroke="#3FB583" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <text x="28" y="38" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">ОБРАЗОВАНИЕ  ·  АКАДЕМИЯ</text>
+    <text x="28" y="76" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">Зачётка</text>
+    <text x="28" y="108" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">Изоляция филиалов, студенты, темы КТП</text>
+    <text x="28" y="129" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">с балансом часов, материалы, онлайн-тесты</text>
+    <text x="28" y="150" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">и гибкие ведомости со входом Umbrella ID.</text>
+
+    <rect x="28" y="174" width="190" height="28" rx="14" fill="#15231C" stroke="#3FB583" stroke-opacity="0.38"/>
+    <circle cx="44" cy="188" r="4" fill="#3FB583"/>
+    <text x="56" y="192" fill="#A3E6C7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="500">zachetka.umbrella.su</text>
+  </g>
+
+  <!-- Card 5: umbrella-ui (374 x 224) -->
+  <g transform="translate(804, 254)">
+    <rect width="374" height="224" rx="24" fill="url(#tileBase)" stroke="url(#tileRim)" stroke-width="1.2"/>
+    <!-- Brand Swatch Trio -->
+    <circle cx="290" cy="54" r="13" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="312" cy="54" r="13" fill="#2E2B27" stroke="#FFF5EC" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="334" cy="54" r="13" fill="#D4785A" stroke="#FFF5EC" stroke-opacity="0.45" stroke-width="1.2"/>
+
+    <text x="28" y="38" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">ПЛАТФОРМА  ·  ДИЗАЙН-СИСТЕМА</text>
+    <text x="28" y="76" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">umbrella-ui</text>
+    <text x="28" y="108" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">Палитра «тёплый антрацит» с терракотовым</text>
+    <text x="28" y="129" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">акцентом, токены Tailwind CSS 4 и общий</text>
+    <text x="28" y="150" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">каркас AppShell для всех веб-продуктов.</text>
+
+    <rect x="28" y="174" width="154" height="28" rx="14" fill="#261E1A" stroke="#D4785A" stroke-opacity="0.45"/>
+    <text x="105" y="192" text-anchor="middle" fill="#E8957C" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">Vue 3 · v0.3.2</text>
+  </g>
+
+  <!-- ================= ROW 3: NATIVE DESKTOP & R&D ================= -->
+  <!-- Card 6: Umbrella Island (766 x 204) -->
+  <g transform="translate(22, 494)">
+    <rect width="766" height="204" rx="24" fill="url(#tileWarm)" stroke="url(#tileRim)" stroke-width="1.2"/>
+
+    <!-- Precision Dynamic Island Hardware Capsule -->
+    <g transform="translate(494, 24)">
+      <rect width="244" height="48" rx="24" fill="#080707" stroke="#FFF5EC" stroke-opacity="0.18" stroke-width="1.2"/>
+      <rect x="12" y="11" width="26" height="26" rx="8" fill="#2A201B" stroke="#D4785A" stroke-opacity="0.5"/>
+      <circle cx="25" cy="24" r="5.5" fill="#E8957C"/>
+      <text x="48" y="22" fill="#F5EFEA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11.5" font-weight="600">WASAPI · AI Hub</text>
+      <text x="48" y="36" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5">Live Lyrics · 60 FPS</text>
+      <!-- Animated-look Equalizer -->
+      <rect x="196" y="18" width="3.5" height="13" rx="1.75" fill="#E8957C"/>
+      <rect x="203" y="12" width="3.5" height="24" rx="1.75" fill="#3FB583"/>
+      <rect x="210" y="20" width="3.5" height="10" rx="1.75" fill="#E8957C"/>
+      <rect x="217" y="15" width="3.5" height="18" rx="1.75" fill="#F5EFEA"/>
+      <rect x="224" y="19" width="3.5" height="11" rx="1.75" fill="#3FB583"/>
+    </g>
+
+    <text x="30" y="38" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">НАТИВНЫЙ ДЕСКТОП  ·  WINDOWS 10 / 11</text>
+    <text x="30" y="78" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="31" font-weight="700" letter-spacing="-0.8">Umbrella Island</text>
+    <text x="30" y="112" fill="#C4B6A4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14.5">Dynamic Island на Tauri v2 и Rust: системный звук GSMTC/CoreAudio с живым эквалайзером,</text>
+    <text x="30" y="134" fill="#C4B6A4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14.5">мульти-чат ИИ-хаб, 24/7 радио и микшер природы, полка файлов, пипетка 60 FPS и 1-click апдейтер.</text>
+
+    <rect x="30" y="158" width="232" height="28" rx="14" fill="#15231C" stroke="#3FB583" stroke-opacity="0.38"/>
+    <circle cx="46" cy="172" r="4" fill="#3FB583"/>
+    <text x="58" y="176" fill="#A3E6C7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="500">v2.0.1 · Portable .exe</text>
+
+    <rect x="272" y="158" width="168" height="28" rx="14" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.09"/>
+    <text x="356" y="176" text-anchor="middle" fill="#8C7F72" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Tauri v2 · Rust · Win32</text>
+  </g>
+
+  <!-- Card 7: «Путь» + umbrella-uptime R&D Card (374 x 204) -->
+  <g transform="translate(804, 494)">
+    <rect width="374" height="204" rx="24" fill="url(#tileBase)" stroke="url(#tileRim)" stroke-width="1.2"/>
+    <!-- Constellation Node Motif -->
+    <g transform="translate(294, 24)">
+      <circle cx="16" cy="28" r="3.5" fill="#E5A946"/>
+      <circle cx="34" cy="14" r="4" fill="#E8957C"/>
+      <circle cx="46" cy="32" r="3.5" fill="#E5A946"/>
+      <line x1="16" y1="28" x2="34" y2="14" stroke="#E5A946" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="34" y1="14" x2="46" y2="32" stroke="#E5A946" stroke-opacity="0.45" stroke-width="1.2"/>
+    </g>
+
+    <text x="28" y="38" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">ЛАБОРАТОРИЯ  ·  GAME R&amp;D</text>
+    <text x="28" y="78" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">«Путь»</text>
+    <text x="28" y="110" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">Браузерная idle-RPG культивации: 10 доменов</text>
+    <text x="28" y="131" fill="#B5A48F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14">на FastAPI, меридианы, бои и карта мира.</text>
+
+    <rect x="28" y="158" width="146" height="28" rx="14" fill="#251F14" stroke="#E5A946" stroke-opacity="0.42"/>
+    <circle cx="44" cy="172" r="4" fill="#E5A946"/>
+    <text x="56" y="176" fill="#F2CA7E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12" font-weight="600">В разработке</text>
+  </g>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" fill="none">
+  <defs>
+    <!-- Deep Obsidian-Anthracite Canvas -->
+    <linearGradient id="canvasBg" x1="600" y1="0" x2="600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151311"/>
+      <stop offset="45%" stop-color="#0E0D0C"/>
+      <stop offset="100%" stop-color="#090807"/>
+    </linearGradient>
+
+    <!-- Warm Terracotta Studio Backlight -->
+    <radialGradient id="topSpotlight" cx="50%" cy="14%" r="54%">
+      <stop offset="0%" stop-color="#D4785A" stop-opacity="0.30"/>
+      <stop offset="48%" stop-color="#D4785A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0E0D0C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="horizonGlow" cx="50%" cy="98%" r="45%">
+      <stop offset="0%" stop-color="#E8957C" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#090807" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Specular Top-Lit Glass Rim -->
+    <linearGradient id="outerRim" x1="600" y1="0" x2="600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5EC" stop-opacity="0.30"/>
+      <stop offset="22%" stop-color="#FFF5EC" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFF5EC" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- App Icon Squircle Material -->
+    <linearGradient id="squircleFill" x1="564" y1="44" x2="636" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E2723"/>
+      <stop offset="55%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#13110F"/>
+    </linearGradient>
+    <linearGradient id="squircleRim" x1="564" y1="44" x2="636" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2A991" stop-opacity="0.80"/>
+      <stop offset="50%" stop-color="#D4785A" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FFF5EC" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="canopyGrad" x1="576" y1="62" x2="624" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B29B"/>
+      <stop offset="100%" stop-color="#D4785A"/>
+    </linearGradient>
+
+    <!-- Apple Metallic Display Typography Gradient -->
+    <linearGradient id="heroTitle" x1="600" y1="176" x2="600" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#F4EDE6"/>
+      <stop offset="100%" stop-color="#B9AA99"/>
+    </linearGradient>
+
+    <!-- Glass Dock Card Material -->
+    <linearGradient id="dockFill" x1="0" y1="364" x2="0" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#231F1C" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#141210" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="dockRim" x1="0" y1="364" x2="0" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5EC" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFF5EC" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="hairlineGlow" x1="90" y1="342" x2="1110" y2="342" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5EC" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FFF5EC" stop-opacity="0.07"/>
+      <stop offset="50%" stop-color="#D4785A" stop-opacity="0.35"/>
+      <stop offset="75%" stop-color="#FFF5EC" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFF5EC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Rounded Frame -->
+  <rect x="1" y="1" width="1198" height="498" rx="32" fill="url(#canvasBg)"/>
+  <rect x="1" y="1" width="1198" height="498" rx="32" fill="url(#topSpotlight)"/>
+  <rect x="1" y="1" width="1198" height="498" rx="32" fill="url(#horizonGlow)"/>
+  <rect x="1" y="1" width="1198" height="498" rx="32" stroke="url(#outerRim)" stroke-width="1.5"/>
+
+  <!-- Precision Optical Concentric Rings -->
+  <circle cx="600" cy="80" r="130" stroke="#FFF5EC" stroke-opacity="0.04" stroke-width="1"/>
+  <circle cx="600" cy="80" r="225" stroke="#FFF5EC" stroke-opacity="0.03" stroke-width="1"/>
+  <circle cx="600" cy="80" r="330" stroke="#FFF5EC" stroke-opacity="0.02" stroke-width="1"/>
+  <line x1="90" y1="342" x2="1110" y2="342" stroke="url(#hairlineGlow)" stroke-width="1"/>
+
+  <!-- Top Specular Highlight Bar -->
+  <line x1="360" y1="1.5" x2="840" y2="1.5" stroke="#FFF5EC" stroke-opacity="0.42" stroke-width="1.2"/>
+
+  <!-- macOS / iOS Precision Squircle Emblem -->
+  <rect x="564" y="44" width="72" height="72" rx="20" fill="url(#squircleFill)" stroke="url(#squircleRim)" stroke-width="1.3"/>
+  <rect x="568" y="48" width="64" height="64" rx="16.5" stroke="#FFF5EC" stroke-opacity="0.05" stroke-width="1"/>
+  <!-- Umbrella Mark -->
+  <path d="M600 61 C583 61 574 71 573 80.5 C578.5 78 584 78 588 80.5 C592 78 596.5 78 600 80.5 C603.5 78 608 78 612 80.5 C616 78 621.5 78 627 80.5 C626 71 617 61 600 61 Z" fill="url(#canopyGrad)"/>
+  <path d="M600 58.5 L600 94 C600 98.5 594.2 99.5 593.2 95" stroke="#F7F2EC" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+
+  <!-- Dynamic Island Status Pill -->
+  <rect x="456" y="134" width="288" height="28" rx="14" fill="#181513" fill-opacity="0.9" stroke="#D4785A" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="476" cy="148" r="5.5" fill="#3FB583" fill-opacity="0.22"/>
+  <circle cx="476" cy="148" r="3.2" fill="#3FB583"/>
+  <text x="610" y="152" text-anchor="middle" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">STUDIO UMBRELLA  ·  UMBRELLA.SU</text>
+
+  <!-- Hero Keynote Headline -->
+  <text x="600" y="230" text-anchor="middle" fill="url(#heroTitle)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif" font-size="66" font-weight="700" letter-spacing="-2.2">Studio Umbrella.</text>
+
+  <!-- Subheadline & Lead -->
+  <text x="600" y="274" text-anchor="middle" fill="#D9D0C5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="500" letter-spacing="-0.3">Независимые продукты. Единая инженерная ДНК.</text>
+  <text x="600" y="306" text-anchor="middle" fill="#8C7F72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="14.5" font-weight="400">Облачное ядро, цифровые сервисы колледжа и нативный десктоп — в эстетике абсолютной ясности.</text>
+
+  <!-- Bottom 4 Glassmorphic Bento Metric Tiles -->
+  <!-- Tile 1: Identity -->
+  <g transform="translate(64, 366)">
+    <rect width="252" height="88" rx="18" fill="url(#dockFill)" stroke="url(#dockRim)" stroke-width="1.1"/>
+    <circle cx="228" cy="24" r="4" fill="#D4785A"/>
+    <text x="22" y="29" fill="#8C7F72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">ЕДИНЫЙ ВХОД</text>
+    <text x="22" y="55" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">Umbrella ID · OIDC</text>
+    <text x="22" y="74" fill="#B5A48F" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11">RS256 · PKCE S256 · at+jwt</text>
+  </g>
+
+  <!-- Tile 2: Design System -->
+  <g transform="translate(336, 366)">
+    <rect width="252" height="88" rx="18" fill="url(#dockFill)" stroke="url(#dockRim)" stroke-width="1.1"/>
+    <circle cx="212" cy="24" r="4" fill="#1C1917" stroke="#FFF5EC" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="220" cy="24" r="4" fill="#2E2B27" stroke="#FFF5EC" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="228" cy="24" r="4" fill="#D4785A"/>
+    <text x="22" y="29" fill="#8C7F72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">ДИЗАЙН-КОД</text>
+    <text x="22" y="55" fill="#E8957C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">Warm Anthracite</text>
+    <text x="22" y="74" fill="#B5A48F" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11">umbrella-ui v0.3.2 · AppShell</text>
+  </g>
+
+  <!-- Tile 3: Observability -->
+  <g transform="translate(608, 366)">
+    <rect width="252" height="88" rx="18" fill="url(#dockFill)" stroke="url(#dockRim)" stroke-width="1.1"/>
+    <circle cx="228" cy="24" r="4" fill="#3FB583"/>
+    <text x="22" y="29" fill="#8C7F72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">НАБЛЮДАЕМОСТЬ</text>
+    <text x="22" y="55" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">99.9% SLO · Console</text>
+    <text x="22" y="74" fill="#B5A48F" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11">Contract v1 · age · /status</text>
+  </g>
+
+  <!-- Tile 4: Core Stack -->
+  <g transform="translate(880, 366)">
+    <rect width="256" height="88" rx="18" fill="url(#dockFill)" stroke="url(#dockRim)" stroke-width="1.1"/>
+    <circle cx="232" cy="24" r="4" fill="#D9D0C5"/>
+    <text x="22" y="29" fill="#8C7F72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.4">ИНЖЕНЕРНЫЙ СТЕК</text>
+    <text x="22" y="55" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">FastAPI · Vue 3 · Rust</text>
+    <text x="22" y="74" fill="#B5A48F" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="11">PostgreSQL · Dishka · Tauri v2</text>
+  </g>
+</svg>

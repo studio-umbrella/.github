@@ -1,32 +1,92 @@
-# ☂ Studio Umbrella
+<div align="center">
 
-Продуктовая и инженерная студия под брендом **Umbrella**: создаём веб-сервисы для учебного процесса колледжа, нативные десктопные инструменты и единую облачную платформу, на которой живут все наши продукты.
+<img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/hero.svg" alt="Studio Umbrella — Независимые продукты. Единая инженерная ДНК." width="100%" />
 
-## Продукты
+<br />
 
-### Образование
-| Продукт | Назначение |
-|---|---|
-| [**Strike**](https://strike.umbrella.su) | Расписание колледжа и расчёт нагрузки/зарплаты преподавателей. Публичное PWA-расписание по группе и преподавателю, подписка `.ics` и Telegram-уведомления об изменениях. |
-| [**Зачётка**](https://zachetka.umbrella.su) | Мультифилиальный учёт студентов, КТП, учебных материалов, онлайн-тестов и оценочных ведомостей с выгрузкой в `.xlsx`. |
+<p>
+  <a href="https://id.umbrella.su"><img src="https://img.shields.io/badge/Umbrella_ID-id.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=D4785A" alt="Umbrella ID" /></a>
+  <a href="https://console.umbrella.su"><img src="https://img.shields.io/badge/Console-console.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Console" /></a>
+  <a href="https://strike.umbrella.su"><img src="https://img.shields.io/badge/Strike-strike.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Strike" /></a>
+  <a href="https://zachetka.umbrella.su"><img src="https://img.shields.io/badge/Зачётка-zachetka.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Зачётка" /></a>
+  <a href="https://github.com/studio-umbrella/umbrella-island-releases/releases/latest"><img src="https://img.shields.io/badge/Island_v2.0.1-Windows_10%2F11-181513?style=flat-square&labelColor=0E0D0C&color=3FB583" alt="Umbrella Island" /></a>
+</p>
 
-### Платформа
-| Продукт | Назначение |
-|---|---|
-| [**Umbrella ID**](https://id.umbrella.su) | Единый вход для экосистемы Umbrella (собственный провайдер OpenID Connect, `RS256` + `PKCE`). |
-| [**Umbrella Console**](https://console.umbrella.su) | Наблюдаемость, SLO и бюджеты ошибок, инциденты с ветками в Telegram, релизы, бэкапы (`age`) и статус-страница. |
-| **umbrella-ui** | Единая дизайн-система («тёплый антрацит») и общий каркас интерфейса всех веб-продуктов на Vue 3 и Tailwind CSS 4. |
+</div>
 
-### Десктоп и Лаборатория
-| Продукт | Назначение |
-|---|---|
-| [**Umbrella Island**](https://github.com/studio-umbrella/umbrella-island-releases/releases/latest) | Нативный Dynamic Island для Windows 10/11 (`Tauri v2` + `Rust` + `React`): управление медиа с живым эквалайзером и текстами песен, мульти-чат ИИ-хаб, 24/7 WASAPI-радио и микшер звуков природы, полка файлов, скриншоты и пипетка 60 FPS. |
-| **Путь** | Браузерная idle-RPG по мотивам цикла книг «Путь» (в разработке). |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/divider.svg" width="100%" alt="" />
+</p>
 
-## Как мы строим продукты
+<div align="center">
+  <sub>ФИЛОСОФИЯ ЭКОСИСТЕМЫ</sub>
+  <h2>Один вход. Одно лицо. Один пульт.</h2>
+  <p>
+    <b>Studio Umbrella</b> — продуктовая и инженерная студия. Мы создаём академические сервисы для колледжа,<br />
+    нативные десктопные инструменты и собственную облачную платформу, связанную тонкими контрактами.
+  </p>
+</div>
 
-- **Единый стек и строгие домены:** Python 3.13 + FastAPI + SQLAlchemy 2 + Dishka на бэкенде, Vue 3 + Tailwind CSS 4 на вебе, Rust + Tauri v2 на десктопе, PostgreSQL и Docker.
-- **Независимость через контракты:** продукты не знают друг о друге напрямую — они общаются через токены **Umbrella ID** (`OIDC`), отдают телеметрию по контракту **Umbrella Console v1** и собирают интерфейс на токенах **umbrella-ui**.
-- **Надёжная поставка:** автодеплой по push в основную ветку с преддеплойным дампом БД, проверкой `/health` и автоматическим откатом при сбое; для десктопа — закрытые исходники с публикацией подписанных сборок в публичное зеркало релизов.
+<br />
 
-<sub>Исходные репозитории закрыты. Официальные сборки десктопных продуктов публикуются в публичных `*-releases` зеркалах. © Studio Umbrella</sub>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/bento.svg" alt="Семейство продуктов Studio Umbrella" width="100%" />
+</p>
+
+<br />
+
+<table width="100%">
+  <tr>
+    <td width="33.3%" valign="top">
+      <sub><b>01 · АРХИТЕКТУРА И СТЕК</b></sub>
+      <h4>Строгие домены</h4>
+      <p>
+        <code>Python 3.13</code> + <code>FastAPI</code> + <code>Dishka</code> на бэкенде, <code>Vue 3</code> + <code>Tailwind CSS 4</code> в вебе, <code>Rust</code> + <code>Tauri v2</code> на десктопе и изолированный <code>PostgreSQL</code> в основе каждого сервиса.
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <sub><b>02 · ЭКОСИСТЕМА</b></sub>
+      <h4>Автономность сервисов</h4>
+      <p>
+        Продукты не знают о внутреннем устройстве друг друга: вход даёт <b>Umbrella ID</b> (<code>OIDC</code>), эстетику — <b>umbrella-ui</b>, а мониторинг и <code>99.9% SLO</code> — <b>Umbrella Console</b>.
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <sub><b>03 · НАДЁЖНОСТЬ</b></sub>
+      <h4>Zero-Fear поставка</h4>
+      <p>
+        Автовыкатка с преддеплойным <code>pg_dump</code> и мгновенным откатом по <code>/health</code>. Исходный код закрыт; клиентские сборки выходят в публичных <code>*-releases</code> зеркалах.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<div align="center">
+  <sub>ЭСТЕТИКА И ИНТЕРФЕЙС</sub>
+  <h2>Тёплый антрацит. Спокойствие в каждой детали.</h2>
+</div>
+
+<br />
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/design-dna.svg" alt="Дизайн-код Studio Umbrella" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<div align="center">
+  <sub><b>☂ STUDIO UMBRELLA</b> &nbsp;·&nbsp; DESIGNED FOR CLARITY. ENGINEERED TO ENDURE.</sub><br />
+  <sub>
+    <a href="https://id.umbrella.su">id.umbrella.su</a> &nbsp;·&nbsp;
+    <a href="https://console.umbrella.su">console.umbrella.su</a> &nbsp;·&nbsp;
+    <a href="https://strike.umbrella.su">strike.umbrella.su</a> &nbsp;·&nbsp;
+    <a href="https://zachetka.umbrella.su">zachetka.umbrella.su</a> &nbsp;·&nbsp;
+    <a href="https://github.com/studio-umbrella/umbrella-island-releases/releases/latest">Скачать Umbrella Island для Windows</a>
+  </sub>
+</div>
