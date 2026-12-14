@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/hero.svg" alt="Studio Umbrella — Независимые продукты. Единая инженерная ДНК." width="100%" />
+<img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/hero.jpg" alt="Studio Umbrella — Независимые продукты. Единая инженерная ДНК." width="100%" />
 
 <br />
 
@@ -31,7 +31,7 @@
 <br />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/bento.svg" alt="Семейство продуктов Studio Umbrella" width="100%" />
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/bento.jpg" alt="Семейство продуктов Studio Umbrella" width="100%" />
 </p>
 
 <table width="100%">
@@ -93,7 +93,7 @@
 <br />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/design-dna.svg" alt="Дизайн-код Studio Umbrella" width="100%" />
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/design-dna.jpg" alt="Дизайн-код Studio Umbrella" width="100%" />
 </p>
 
 <p align="center">
