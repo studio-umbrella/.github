@@ -37,15 +37,31 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://chat.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-chat.jpg" alt="Umbrella Chat" width="100%" /></a>
+      <a href="https://id.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-sso.jpg" alt="Umbrella ID — OIDC Identity Provider" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://strike.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-strike.jpg" alt="Strike" width="100%" /></a>
+      <a href="https://console.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-console.jpg" alt="Umbrella Console — Control Plane & 99.9% SLO" width="100%" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://zachetka.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-zachetka.jpg" alt="Зачётка" width="100%" /></a>
+      <a href="https://chat.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-chat.jpg" alt="Umbrella Chat — Voice & Messaging" width="100%" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-ui.jpg" alt="umbrella-ui — Warm Anthracite Design System" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://strike.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-strike.jpg" alt="Strike — Расписание и экономика колледжа" width="100%" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://zachetka.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-zachetka.jpg" alt="Зачётка — Рабочее место преподавателя" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/studio-umbrella/umbrella-island-releases/releases/latest"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-island.jpg" alt="Umbrella Island — Native Dynamic Island for Windows" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-game.jpg" alt="Путь — Game R&D" width="100%" />
@@ -94,6 +110,12 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/design-dna.jpg" alt="Дизайн-код Studio Umbrella" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/architecture.jpg" alt="Системная архитектура Studio Umbrella — Isolated by Design" width="100%" />
 </p>
 
 <p align="center">
