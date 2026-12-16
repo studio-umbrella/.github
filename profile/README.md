@@ -5,7 +5,9 @@
 <br />
 
 <p>
-  <a href="https://id.umbrella.su"><img src="https://img.shields.io/badge/Umbrella_ID-id.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=D4785A" alt="Umbrella ID" /></a>
+  <a href="https://umbrella.su"><img src="https://img.shields.io/badge/Studio_Umbrella-umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=D4785A" alt="Studio Umbrella" /></a>
+  <a href="https://play.umbrella.su"><img src="https://img.shields.io/badge/Umbrella_Play-play.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=D94836" alt="Umbrella Play" /></a>
+  <a href="https://id.umbrella.su"><img src="https://img.shields.io/badge/Umbrella_ID-id.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella ID" /></a>
   <a href="https://console.umbrella.su"><img src="https://img.shields.io/badge/Console-console.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Console" /></a>
   <a href="https://chat.umbrella.su"><img src="https://img.shields.io/badge/Chat-chat.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Chat" /></a>
   <a href="https://strike.umbrella.su"><img src="https://img.shields.io/badge/Strike-strike.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Strike" /></a>
@@ -23,8 +25,8 @@
   <sub>ФИЛОСОФИЯ ЭКОСИСТЕМЫ</sub>
   <h2>Один вход. Одно лицо. Один пульт.</h2>
   <p>
-    <b>Studio Umbrella</b> — продуктовая и инженерная студия. Мы создаём академические сервисы для колледжа,<br />
-    нативные десктопные инструменты и собственную облачную платформу, связанную тонкими контрактами.
+    <b>Studio Umbrella</b> — независимая продуктовая и инженерная студия. Мы создаём игровые RP-миры и нативные<br />
+    десктопные лаунчеры, академические сервисы и собственную облачную платформу, связанную тонкими контрактами.
   </p>
 </div>
 
@@ -35,6 +37,14 @@
 </p>
 
 <table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-play.jpg" alt="Umbrella Play — Gaming Worlds & Unified Launcher" width="100%" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-landing.jpg" alt="Studio Umbrella — Official Ecosystem Portal" width="100%" /></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://id.umbrella.su"><img src="https://raw.githubusercontent.com/studio-umbrella/.github/main/profile/assets/cards/products/umbrella-sso.jpg" alt="Umbrella ID — OIDC Identity Provider" width="100%" /></a>
@@ -125,11 +135,13 @@
 <div align="center">
   <sub><b>☂ STUDIO UMBRELLA</b> &nbsp;·&nbsp; DESIGNED FOR CLARITY. ENGINEERED TO ENDURE.</sub><br />
   <sub>
+    <a href="https://umbrella.su">umbrella.su</a> &nbsp;·&nbsp;
+    <a href="https://play.umbrella.su">play.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://id.umbrella.su">id.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://console.umbrella.su">console.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://chat.umbrella.su">chat.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://strike.umbrella.su">strike.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://zachetka.umbrella.su">zachetka.umbrella.su</a> &nbsp;·&nbsp;
-    <a href="https://github.com/studio-umbrella/umbrella-island-releases/releases/latest">Скачать Umbrella Island для Windows</a>
+    <a href="https://github.com/studio-umbrella/umbrella-island-releases/releases/latest">Umbrella Island</a>
   </sub>
 </div>
