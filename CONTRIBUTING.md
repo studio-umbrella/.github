@@ -66,9 +66,14 @@ ci(deploy): roll back on failed healthcheck
 Дальше разделы в этом порядке: **Возможности**, **Структура**, **Локальный запуск**,
 **Деплой**, затем специфичные для продукта.
 
+## Версии и CHANGELOG
+
+- В корне каждого репозитория лежат `VERSION` ([SemVer 2.0.0](https://semver.org/lang/ru/)) и русскоязычный `CHANGELOG.md` ([Keep a Changelog 1.1.0](https://keepachangelog.com/ru/1.1.0/)).
+- Эндпоинт `/health` и подвал интерфейса отдают ту же семантическую версию, что записана в `VERSION`.
+
 ## Подключение продукта к платформе
 
-- **Вход** — через Umbrella ID (OIDC, Authorization Code + PKCE), см. README `umbrella-sso`.
-- **Наблюдение** — по контракту Umbrella Console: `/health`, манифест
-  `/.well-known/umbrella.json`, события релизов и бэкапов на `/api/v1/ingest`.
-- **Интерфейс** — токены и каркас из `umbrella-ui`.
+- **Вход и права** — через Umbrella ID (единая сессия `*.umbrella.su`, OIDC Authorization Code + PKCE для десктопных и внешних клиентов, гранулярная модель прав `permissions` без ролей), см. README `umbrella-sso`.
+- **Наблюдение** — по контракту Umbrella Console (`7/7` Readiness): `/health`, манифест
+  `/.well-known/umbrella.json`, события релизов и шифрованные бэкапы `age` на `/api/v1/ingest`.
+- **Интерфейс** — токены и компоненты дизайн-системы `umbrella-ui` (`v0.4.0`).

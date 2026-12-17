@@ -9,6 +9,7 @@
   <a href="https://play.umbrella.su"><img src="https://img.shields.io/badge/Umbrella_Play-play.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=D94836" alt="Umbrella Play" /></a>
   <a href="https://id.umbrella.su"><img src="https://img.shields.io/badge/Umbrella_ID-id.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella ID" /></a>
   <a href="https://console.umbrella.su"><img src="https://img.shields.io/badge/Console-console.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Console" /></a>
+  <a href="https://support.umbrella.su"><img src="https://img.shields.io/badge/Support-support.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Support" /></a>
   <a href="https://chat.umbrella.su"><img src="https://img.shields.io/badge/Chat-chat.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Umbrella Chat" /></a>
   <a href="https://strike.umbrella.su"><img src="https://img.shields.io/badge/Strike-strike.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Strike" /></a>
   <a href="https://zachetka.umbrella.su"><img src="https://img.shields.io/badge/Зачётка-zachetka.umbrella.su-181513?style=flat-square&labelColor=0E0D0C&color=242220" alt="Зачётка" /></a>
@@ -94,14 +95,14 @@
       <sub><b>02 · ЭКОСИСТЕМА</b></sub>
       <h4>Автономность сервисов</h4>
       <p>
-        Продукты не знают о внутреннем устройстве друг друга: вход даёт <b>Umbrella ID</b> (<code>OIDC</code>), эстетику — <b>umbrella-ui</b>, а мониторинг и <code>99.9% SLO</code> — <b>Umbrella Console</b>.
+        Продукты не знают о внутреннем устройстве друг друга: единую сессию, Passkeys и гранулярные права даёт <b>Umbrella ID</b>, эстетику — <b>umbrella-ui v0.4.0</b>, а мониторинг <code>7/7</code> и <code>99.9% SLO</code> — <b>Umbrella Console</b>.
       </p>
     </td>
     <td width="33.3%" valign="top">
       <sub><b>03 · НАДЁЖНОСТЬ</b></sub>
       <h4>Zero-Fear поставка</h4>
       <p>
-        Автовыкатка с преддеплойным <code>pg_dump</code> и мгновенным откатом по <code>/health</code>. Исходный код закрыт; клиентские сборки выходят в публичных <code>*-releases</code> зеркалах.
+        Автовыкатка с преддеплойным <code>pg_dump</code>, шифрованными бэкапами <code>age</code> в S3 и контролем <code>/health</code>. Исходный код закрыт; клиентские сборки выходят в публичных <code>*-releases</code> зеркалах.
       </p>
     </td>
   </tr>
@@ -139,6 +140,7 @@
     <a href="https://play.umbrella.su">play.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://id.umbrella.su">id.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://console.umbrella.su">console.umbrella.su</a> &nbsp;·&nbsp;
+    <a href="https://support.umbrella.su">support.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://chat.umbrella.su">chat.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://strike.umbrella.su">strike.umbrella.su</a> &nbsp;·&nbsp;
     <a href="https://zachetka.umbrella.su">zachetka.umbrella.su</a> &nbsp;·&nbsp;
